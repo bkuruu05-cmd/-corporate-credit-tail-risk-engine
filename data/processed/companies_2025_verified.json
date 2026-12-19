@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "project": "cbam-risk-engine",
+    "phase": "Phase 1 — Verifiable Data & Feasibility Audit",
+    "audit_date": "2026-12-11",
+    "zero_assumption_rule": "Every non-null corporate number is sourced verbatim from official FY2025 BIST/KAP/IR PDF disclosures with exact source_file and 1-indexed PDF page. Undisclosed metrics are recorded as null with status NOT_DISCLOSED_IN_REPORT.",
+    "reporting_year": 2025
+  },
+  "market_data_summary": {
+    "fx_source": "Frankfurter API (ECB Reference Rates)",
+    "fx_rows": 1524,
+    "fx_date_range": "2020-12-31 to 2026-12-10",
+    "fx_latest": {
+      "date": "2026-12-10",
+      "eur_try": 55.4666,
+      "eur_usd": 1.0855,
+      "usd_try": 51.0977
+    },
+    "eua_source": "Yahoo Finance CO2.L (SparkChange Physical Carbon EUA ETC, EUR)",
+    "eua_rows": 1302,
+    "eua_date_range": "2021-10-18 to 2026-12-11",
+    "eua_stats_eur": {
+      "min": 49.665,
+      "max": 96.415,
+      "mean": 74.6184,
+      "latest": 77.4
+    },
+    "overlap_return_days": 1297,
+    "annualized_volatility": {
+      "eua_eur": 0.378,
+      "eur_try": 0.2007,
+      "eur_usd": 0.0762,
+      "usd_try": 0.189
+    },
+    "correlation_matrix": {
+      "eua_eur": {"eua_eur": 1.0, "eur_try": 0.0183, "eur_usd": 0.0337, "usd_try": 0.0058},
+      "eur_try": {"eua_eur": 0.0183, "eur_try": 1.0, "eur_usd": 0.3387, "usd_try": 0.9252},
+      "eur_usd": {"eua_eur": 0.0337, "eur_try": 0.3387, "eur_usd": 1.0, "usd_try": -0.0438},
+      "usd_try": {"eua_eur": 0.0058, "eur_try": 0.9252, "eur_usd": -0.0438, "usd_try": 1.0}
+    },
+    "joint_95pct_shock_days": 9
+  },
+  "companies": {
+    "EREGL": {
+      "company_name": "Ereğli Demir ve Çelik Fabrikaları T.A.Ş.",
+      "sector": "Integrated Steel (BOF)",
+      "functional_currency": "USD (non-TMS 29; consolidated reports presented in Bin USD and Bin TL)",
+      "go_no_go": "PASS",
+      "go_no_go_reason": "Complete audited FY2025 financials in USD and TL plus explicit 2025 TSRS EU SKDM volume share (~10%) and BOF crude steel Scope 1+2 inventory (17,782,099 tCO2eq over 8,089,587 t crude steel).",
+      "financials": {
+        "revenue_usd": {"value": 5298745, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 10},
+        "revenue_tl": {"value": 208909904, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 10},
+        "export_revenue_usd_pres": {"value": 1130, "unit": "mn USD", "source_file": "EREGL__78c4ac4843ed356e9cb8ad95bfe59e67.pdf", "page": 9},
+        "foreign_iron_steel_sales_tl": {"value": 39828844, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 78},
+        "foreign_other_sales_tl": {"value": 4706603, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 78},
+        "operating_profit_usd": {"value": 252417, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 10},
+        "operating_profit_tl": {"value": 9951865, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 10},
+        "d_and_a_tl": {"value": 10143868, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 78},
+        "ebitda_usd": {"value": 501, "unit": "mn USD", "source_file": "EREGL__78c4ac4843ed356e9cb8ad95bfe59e67.pdf", "page": 9},
+        "parent_net_income_usd": {"value": 12981, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 10},
+        "cash_usd": {"value": 2695176, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 8},
+        "cash_tl": {"value": 115476723, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 8},
+        "total_borrowings_usd": {"value": 3688961, "unit": "Bin USD (558032 ST + 374269 curr LT + 2756660 LT)", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 9},
+        "short_term_borrowings_usd": {"value": 558032, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 9},
+        "current_portion_lt_borrowings_usd": {"value": 374269, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 9},
+        "total_borrowings_tl": {"value": 158340895, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 49},
+        "net_debt_usd": {"value": 963, "unit": "mn USD (1.92x EBITDA)", "source_file": "EREGL__78c4ac4843ed356e9cb8ad95bfe59e67.pdf", "page": 11},
+        "debt_maturity_lt_1y_carrying_tl": {"value": 40017071, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 50},
+        "debt_maturity_lt_1y_contractual_outflow_tl": {"value": 43088920, "unit": "Bin TL (42572729 bank/bond + 516191 lease incl. interest)", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 103},
+        "bank_loan_interest_expense_tl": {"value": 9804229, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 82},
+        "lease_interest_expense_tl": {"value": 252129, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 82},
+        "capitalized_borrowing_cost_tl": {"value": 3082594, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 82},
+        "cash_interest_paid_usd": {"value": 319364, "unit": "Bin USD", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 13},
+        "cash_interest_paid_tl": {"value": 12657672, "unit": "Bin TL", "source_file": "EREGL__b0aa609e9190613bcc65971badc0e644.pdf", "page": 13}
+      },
+      "cbam_and_operations": {
+        "crude_steel_production_t": {"value": 8089587, "unit": "ton (100% BOF)", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 28},
+        "finished_steel_production_t": {"value": 7783000, "unit": "ton (5245k HRC + 1610k CRC + 928k Long)", "source_file": "EREGL__78c4ac4843ed356e9cb8ad95bfe59e67.pdf", "page": 6},
+        "total_sales_t": {"value": 7830000, "unit": "ton (5231k HRC + 1668k CRC + 931k Long)", "source_file": "EREGL__78c4ac4843ed356e9cb8ad95bfe59e67.pdf", "page": 7},
+        "total_exports_t": {"value": 1555000, "unit": "ton (19.9% of sales volume)", "source_file": "EREGL__78c4ac4843ed356e9cb8ad95bfe59e67.pdf", "page": 8},
+        "eu_cbam_share_of_total_sales_pct": {"value": 10.0, "unit": "% of total sales volume ('yaklaşık %10')", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 21},
+        "scope1_tco2e": {"value": 16952213, "unit": "tCO2eq", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 28},
+        "scope2_location_tco2e": {"value": 829886, "unit": "tCO2eq", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 28},
+        "scope1_plus_2_tco2e": {"value": 17782099, "unit": "tCO2eq", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 28},
+        "base_2022_intensity_tco2_per_t": {"value": 2.2, "unit": "tCO2/t crude steel", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 33},
+        "scope3_tco2e": {"value": null, "status": "NOT_DISCLOSED_IN_REPORT", "reason": "KGK TSRS first-year Scope 3 transition exemption invoked in 2025 TSRS report.", "source_file": "EREGL__fb53dcbadb4b96bafcec38fecb3d92d0.pdf", "page": 28}
+      }
+    },
+    "KCAER": {
+      "company_name": "Kocaer Çelik Sanayi ve Ticaret A.Ş.",
+      "sector": "Rolling Mill / Value-Added Steel Profiles (no meltshop; purchases billet)",
+      "functional_currency": "TL (TMS 29 purchasing power as of 31.12.2025)",
+      "go_no_go": "PASS",
+      "go_no_go_reason": "Complete audited FY2025 statements, exact Note 33 interest breakdown, 2025 geographic foreign sales breakdown (15% Europe, 5% UK of 77% exports), Note 38 EUR exports (56.31M EUR), and third-party verified Scope 1+2+3 product intensity (1.87 tCO2e/t covering billet precursor).",
+      "financials": {
+        "revenue_tl": {"value": 24111738325, "unit": "TL (31.12.2025 TMS 29)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 9},
+        "domestic_revenue_tl": {"value": 5265506933, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 40},
+        "foreign_revenue_tl": {"value": 18672885264, "unit": "TL (77% share)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 40},
+        "operating_profit_tl": {"value": 2302113464, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 9},
+        "d_and_a_tl": {"value": 515307625, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 12},
+        "adjusted_ebitda_tl": {"value": 3108640000, "unit": "TL (3,108,640 bin TL; 12.9% margin)", "source_file": "KCAER__kocaer-faaliyet-raporu-2025.pdf", "page": 27},
+        "net_income_parent_tl": {"value": 473482682, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 9},
+        "cash_and_equivalents_tl": {"value": 4294554808, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 7},
+        "st_financial_investments_tl": {"value": 883196025, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 7},
+        "total_financial_debt_tl": {"value": 7192498283, "unit": "TL (4875642635 ST + 193341731 curr LT + 2123513917 LT)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 8},
+        "current_portion_lt_borrowings_tl": {"value": 193341731, "unit": "TL", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 8},
+        "fx_loans_eur": {"value": 44884804, "unit": "EUR", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 30},
+        "fx_loans_usd": {"value": 34648312, "unit": "USD", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 30},
+        "net_debt_tl": {"value": 2014747450, "unit": "TL (after deducting cash + ST financial inv; 0.65x Adj EBITDA)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 45},
+        "debt_maturity_lt_1y_tl": {"value": 5068984366, "unit": "TL (5048424974 loans + 7665446 fin lease + 12893946 op lease)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 29},
+        "interest_expense_tl": {"value": 840890937, "unit": "TL (815945972 fin interest + 24944965 TFRS 16 lease interest)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 42},
+        "total_finance_expense_tl": {"value": 2076500672, "unit": "TL (incl. 1094304848 FX loss)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 42},
+        "fx_export_eur": {"value": 56311972, "unit": "EUR (alongside 327,334,968 USD and 2,283,580 GBP)", "source_file": "KCAER__kocaer-celik-konsolide-bdr-31122025.pdf", "page": 46}
+      },
+      "cbam_and_operations": {
+        "production_t": {"value": 648105, "unit": "ton", "source_file": "KCAER__2025-surdurulebilirlik-raporu-tr.pdf", "page": 34},
+        "sales_volume_t": {"value": 682873, "unit": "ton", "source_file": "KCAER__kocaer-celik-2025-finansallar-sunumu.pdf", "page": 4},
+        "foreign_sales_share_pct": {"value": 77.0, "unit": "% (18% domestic, 4% ihraç kayıtlı)", "source_file": "KCAER__kocaer-celik-2025-finansallar-sunumu.pdf", "page": 6},
+        "europe_share_of_foreign_sales_pct": {"value": 15.0, "unit": "% Europe (+ 5% UK, 26% Americas, 51% MENA, 3% Other)", "source_file": "KCAER__kocaer-celik-2025-finansallar-sunumu.pdf", "page": 6},
+        "eu27_exact_tonnage_split": {"value": null, "status": "NOT_DISCLOSED_IN_REPORT", "reason": "Presentation p6 reports 'Avrupa 15%' and 'Birleşik Krallık 5%' of foreign sales without isolating EU-27 vs non-EU European destinations; Phase 2 will treat Europe 15% of foreign (~11.55% of total) as upper bound and UK separately.", "source_file": "KCAER__kocaer-celik-2025-finansallar-sunumu.pdf", "page": 6},
+        "scope1_standalone_tco2e": {"value": 56829.7, "unit": "tCO2e", "source_file": "KCAER__2025-surdurulebilirlik-raporu-tr.pdf", "page": 45},
+        "scope2_standalone_tco2e": {"value": 18587.95, "unit": "tCO2e", "source_file": "KCAER__2025-surdurulebilirlik-raporu-tr.pdf", "page": 45},
+        "scope3_standalone_tco2e": {"value": 1344136.4, "unit": "tCO2e (Cat 1 purchased goods = 1,308,759 tCO2e on p49)", "source_file": "KCAER__2025-surdurulebilirlik-raporu-tr.pdf", "page": 45},
+        "product_ghg_intensity_tco2e_per_t": {"value": 1.87, "unit": "tCO2e/ton product (Scope 1+2+3; consolidated SBTi 1.870 tCO2e/t)", "source_file": "KCAER__2025-surdurulebilirlik-raporu-tr.pdf", "page": 45}
+      }
+    },
+    "IZMDC": {
+      "company_name": "İzmir Demir Çelik Sanayi A.Ş.",
+      "sector": "EAF Steelmaker + Rolling + Port + Power Subsidiary",
+      "functional_currency": "TL (TMS 29 purchasing power as of 31.12.2025)",
+      "go_no_go": "PASS",
+      "go_no_go_reason": "Highest CBAM granularity in sample (explicit 29,125 t GTİP 7216 EU export & verified 0.465 tCO2e/t = 13,542 tCO2e, steel-only Scope 1+2 isolated from coal plant) paired with complete audited FY2025 Note 3 steel segment EBITDA (+392.4M TL) and consolidated FAVÖK (2.81B TL) vs heavy short-term USD debt (25.99B TL debt, 2.06B TL interest).",
+      "financials": {
+        "revenue_consolidated_tl": {"value": 63552846992, "unit": "TL (31.12.2025 TMS 29)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 9},
+        "foreign_revenue_consolidated_tl": {"value": 13736819694, "unit": "TL (21.6% of total)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 62},
+        "operating_profit_consolidated_tl": {"value": 571762330, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 9},
+        "d_and_a_consolidated_tl": {"value": 2238673802, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 12},
+        "ebitda_consolidated_tl": {"value": 2810436132, "unit": "TL (reported FAVÖK = 571,762,330 + 2,238,673,802)", "source_file": "IZMDC__1b6c28e609ef905f672c779b75eff218-1773294141579.pdf", "page": 17},
+        "steel_segment_revenue_tl": {"value": 56750120767, "unit": "TL (Demir-Çelik segment; foreign 13,708,864,760 TL)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 36},
+        "steel_segment_operating_profit_tl": {"value": -921399670, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 36},
+        "steel_segment_d_and_a_tl": {"value": 1313796576, "unit": "TL (implied Steel EBITDA = +392,396,906 TL)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 36},
+        "energy_segment_revenue_tl": {"value": 9107542547, "unit": "TL (Enerji segment; Op Profit 1,459,587,200 + D&A 690,297,815)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 36},
+        "net_income_consolidated_tl": {"value": -1633650824, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 9},
+        "cash_and_equivalents_tl": {"value": 2330484899, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 8},
+        "st_financial_investments_tl": {"value": 2122699273, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 8},
+        "total_financial_debt_tl": {"value": 25989818616, "unit": "TL (USD 567,976,173 + EUR 29,143,700 + TL 142,476,500)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 74},
+        "current_portion_lt_borrowings_tl": {"value": 1389204026, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 8},
+        "fx_debt_usd": {"value": 567976173, "unit": "USD", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 74},
+        "fx_debt_eur": {"value": 29143700, "unit": "EUR", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 74},
+        "net_debt_tl": {"value": 23659333717, "unit": "TL (Total Debt - Cash; 8.42x Consolidated FAVÖK)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 82},
+        "debt_maturity_2026_tl": {"value": 22869710458, "unit": "TL (Note 34 repayment schedule for 2026; Note 34 ST carrying 22,982,110,699 TL)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 75},
+        "debt_maturity_lt_1y_contractual_outflow_tl": {"value": 23671386417, "unit": "TL (23,600,258,576 bank/L/C + 71,127,841 lease)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 81},
+        "interest_expense_tl": {"value": 2060949443, "unit": "TL (excl. 4,899,268,841 FX loss)", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 65},
+        "cash_interest_paid_tl": {"value": 2350163180, "unit": "TL", "source_file": "IZMDC__935b33ec682aeeb472812b4d3e8b36ac-1773294116741.pdf", "page": 12}
+      },
+      "cbam_and_operations": {
+        "billet_production_t": {"value": 2242531, "unit": "ton (100% EAF)", "source_file": "IZMDC__dad4a58ec9d6875f53f74a433cbfebc1-1787117105627.pdf", "page": 68},
+        "finished_production_t": {"value": 1793005, "unit": "ton (1,079,746 rebar + 305,138 profile + 408,121 outsourced)", "source_file": "IZMDC__1b6c28e609ef905f672c779b75eff218-1773294141579.pdf", "page": 18},
+        "total_exports_t": {"value": 537146, "unit": "ton (312,676 bin USD)", "source_file": "IZMDC__1b6c28e609ef905f672c779b75eff218-1773294141579.pdf", "page": 18},
+        "eu_cbam_export_t": {"value": 29125, "unit": "ton (GTİP 7216 structural steel)", "source_file": "IZMDC__dad4a58ec9d6875f53f74a433cbfebc1-1787117105627.pdf", "page": 31},
+        "eu_cbam_share_of_exports_pct": {"value": 5.4, "unit": "% of total exports (90.3% Middle East, 4.3% Other)", "source_file": "IZMDC__dad4a58ec9d6875f53f74a433cbfebc1-1787117105627.pdf", "page": 33},
+        "verified_cbam_embedded_intensity_tco2e_per_t": {"value": 0.465, "unit": "tCO2e/ton (verified CBAM total 13,542 tCO2e)", "source_file": "IZMDC__dad4a58ec9d6875f53f74a433cbfebc1-1787117105627.pdf", "page": 31},
+        "steel_only_scope1_tco2e": {"value": 238303, "unit": "tCO2e (entity-separated from İzdemir Enerji)", "source_file": "IZMDC__dad4a58ec9d6875f53f74a433cbfebc1-1787117105627.pdf", "page": 61},
+        "steel_only_scope2_tco2e": {"value": 574189, "unit": "tCO2e (combined steel intensity 0.3623 tCO2e/t)", "source_file": "IZMDC__dad4a58ec9d6875f53f74a433cbfebc1-1787117105627.pdf", "page": 61}
+      }
+    },
+    "CIMSA": {
+      "company_name": "Çimsa Çimento Sanayi ve Ticaret A.Ş.",
+      "sector": "Cement & Building Materials (Turkey + Spain Buñol + Ireland Mannok)",
+      "functional_currency": "TL (TMS 29 purchasing power as of 31.12.2025)",
+      "go_no_go": "FAIL",
+      "go_no_go_reason": "Rejected under zero-assumption rule: Note 5 explicitly states geographic sales distribution is not disclosed, FY2025 TSRS consolidates Turkey/Spain/Ireland emissions (5.4M tCO2e / 6.8M t cement), and TSRS Table 10 bundles EU ETS + TR ETS + SKDM into a single 216.4M TL figure without Turkey->EU CBAM tonnage.",
+      "financials": {
+        "revenue_tl": {"value": 45906819, "unit": "Bin TL", "source_file": "CIMSA__Cimsa-Cimento-31.12.2025-Finansal-Tablo-ve-Dipnotlar.pdf", "page": 64},
+        "operating_profit_tl": {"value": 4927024, "unit": "Bin TL", "source_file": "CIMSA__cimsa-efr-2025-tr.pdf", "page": 107},
+        "adjusted_ebitda_mn_tl": {"value": 8238, "unit": "mn TL (17.9% margin)", "source_file": "CIMSA__2025-Finansal-Sonuclar-Bilgilendirme-Bulteni.pdf", "page": 1},
+        "net_debt_mn_tl": {"value": 18231, "unit": "mn TL (2.21x Adj EBITDA)", "source_file": "CIMSA__2025-Finansal-Sonuclar-Bilgilendirme-Bulteni.pdf", "page": 1},
+        "debt_maturity_lt_1y_tl": {"value": 7261398, "unit": "Bin TL (loans <1y, excl. 209,644 lease)", "source_file": "CIMSA__cimsa-efr-2025-tr.pdf", "page": 124},
+        "interest_expense_tl": {"value": 2055964, "unit": "Bin TL", "source_file": "CIMSA__Cimsa-Cimento-31.12.2025-Finansal-Tablo-ve-Dipnotlar.pdf", "page": 66}
+      },
+      "cbam_and_operations": {
+        "consolidated_scope1_mn_tco2e": {"value": 5.4, "unit": "mn tCO2e (incl. Spain + Ireland)", "source_file": "CIMSA__Cimsa-TSRS-Uyumlu-Surdurulebilirlik-Raporu-2025.pdf", "page": 19},
+        "consolidated_cement_production_mn_t": {"value": 6.8, "unit": "mn ton", "source_file": "CIMSA__Cimsa-TSRS-Uyumlu-Surdurulebilirlik-Raporu-2025.pdf", "page": 15},
+        "consolidated_intensity_kg_per_t": {"value": 734, "unit": "kg CO2/ton", "source_file": "CIMSA__Cimsa-TSRS-Uyumlu-Surdurulebilirlik-Raporu-2025.pdf", "page": 15},
+        "bundled_carbon_risk_mn_tl": {"value": 216.4, "unit": "mn TL (AB ETS + TR ETS + SKDM combined)", "source_file": "CIMSA__Cimsa-TSRS-Uyumlu-Surdurulebilirlik-Raporu-2025.pdf", "page": 7},
+        "eu_cbam_export_tonnes": {"value": null, "status": "NOT_DISCLOSED_IN_REPORT", "reason": "Note 5 explicitly refuses geographic breakdown of foreign sales; Note 24 gives only consolidated foreign sales including overseas plants.", "source_file": "CIMSA__Cimsa-Cimento-31.12.2025-Finansal-Tablo-ve-Dipnotlar.pdf", "page": 38},
+        "turkey_only_2025_emission_intensity": {"value": null, "status": "NOT_DISCLOSED_IN_REPORT", "reason": "2025 TSRS combines Turkey, Bunol (Spain), and Mannok (Ireland) into a single Scope 1/intensity line; standalone 2024 CDP report precedes Mannok consolidation.", "source_file": "CIMSA__Cimsa-TSRS-Uyumlu-Surdurulebilirlik-Raporu-2025.pdf", "page": 15}
+      }
+    }
+  }
+}

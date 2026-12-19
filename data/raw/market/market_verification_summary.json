@@ -1,0 +1,52 @@
+{
+  "fx_rows": 1524,
+  "fx_start": "2020-12-31",
+  "fx_end": "2026-12-10",
+  "eua_rows": 1302,
+  "eua_start": "2021-10-18",
+  "eua_end": "2026-12-11",
+  "eua_source": "Yahoo Finance CO2.L (SparkChange Physical Carbon EUA ETC, EUR)",
+  "eua_min_eur": 49.665,
+  "eua_max_eur": 96.415,
+  "eua_latest_eur": 77.4,
+  "fx_latest": {
+    "date": "2026-12-10",
+    "eur_try": 55.4666,
+    "eur_usd": 1.0855,
+    "usd_try": 51.0977
+  },
+  "overlap_return_days": 1297,
+  "annualized_volatility": {
+    "eua_eur": 0.378,
+    "eur_try": 0.2007,
+    "eur_usd": 0.0762,
+    "usd_try": 0.189
+  },
+  "correlation_matrix": {
+    "eua_eur": {
+      "eua_eur": 1.0,
+      "eur_try": 0.0183,
+      "eur_usd": 0.0337,
+      "usd_try": 0.0058
+    },
+    "eur_try": {
+      "eua_eur": 0.0183,
+      "eur_try": 1.0,
+      "eur_usd": 0.3387,
+      "usd_try": 0.9252
+    },
+    "eur_usd": {
+      "eua_eur": 0.0337,
+      "eur_try": 0.3387,
+      "eur_usd": 1.0,
+      "usd_try": -0.0438
+    },
+    "usd_try": {
+      "eua_eur": 0.0058,
+      "eur_try": 0.9252,
+      "eur_usd": -0.0438,
+      "usd_try": 1.0
+    }
+  },
+  "joint_95pct_shock_days": 9
+}

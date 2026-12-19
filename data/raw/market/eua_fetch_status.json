@@ -1,0 +1,42 @@
+{
+  "attempts": [
+    {
+      "source": "ICAP_PAGE",
+      "url": "https://icapcarbonaction.com/en/ets-prices",
+      "http_status": 200,
+      "discovered_links": [
+        "https://allowancepriceexplorer.icapcarbonaction.com",
+        "https://icapcarbonaction.com/en/ets-prices",
+        "https://icapcarbonaction.com/en/terms-use-and-documentation-notes-allowance-price-explorer",
+        "https://icapcarbonaction.com/es/ets-precios",
+        "https://icapcarbonaction.com/fr/ets-prix",
+        "https://www.facebook.com/sharer/sharer.php?u=https%3A//icapcarbonaction.com/en/ets-prices",
+        "https://www.linkedin.com/shareArticle?url=https%3A//icapcarbonaction.com/en/ets-prices&amp;title=Allowance%20Price%20Explorer&amp;mini=true"
+      ]
+    },
+    {
+      "source": "YAHOO_CO2.L",
+      "desc": "SparkChange Physical Carbon EUA ETC (LSE, check currency)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CO2.L?period1=1609459200&period2=1797033600&interval=1d",
+      "http_status": 200,
+      "currency": "EUR",
+      "symbol": "CO2.L",
+      "instrumentType": "EQUITY",
+      "points": 1302,
+      "saved_file": "data/raw/market/eua_daily.csv",
+      "saved_rows": 1302,
+      "start_date": "2021-10-18",
+      "end_date": "2026-12-11"
+    },
+    {
+      "source": "YAHOO_ECF=F",
+      "desc": "ICE EUA Futures (check availability)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ECF=F?period1=1609459200&period2=1797033600&interval=1d",
+      "http_status": 200,
+      "currency": "EUR",
+      "symbol": "ECF=F",
+      "instrumentType": "FUTURE",
+      "points": 1
+    }
+  ]
+}
